@@ -1,3 +1,10 @@
+## [0.5.3](https://github.com/chrisingenhaag/brass-notehelper/compare/v0.5.2...v0.5.3) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update vulnerable dependencies ([367e152](https://github.com/chrisingenhaag/brass-notehelper/commit/367e1525e4917474aacb50a8776f28970a033e95))
+
 ## [0.5.2](https://github.com/chrisingenhaag/brass-notehelper/compare/v0.5.1...v0.5.2) (2026-10-18)
 
 
